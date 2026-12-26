@@ -1,121 +1,126 @@
 
-<h1 align="center">🎓 Smart Student Attendance System</h1>
+<div align="center">
 
-<h3 align="center">ClassFrame | Android Attendance Management Application</h3>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:4F46E5,100:00D9FF&height=250&section=header&text=Arnab%20Karmakar&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=AI%20%7C%20Software%20Development%20%7C%20Innovation&descAlignY=58"/>
 
-<p align="center">
-<img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white"/>
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black"/>
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Hello+World!+I+am+Arnab;AI+%26+Machine+Learning+Enthusiast;Android+Application+Developer;Python+Developer;Building+the+Future+with+Code"/>
 
-## 📖 Overview
+<br/>
 
-ClassFrame is an Android-based student attendance
-management application designed to simplify attendance
-tracking in schools, colleges and universities.
+![Profile Views](https://komarev.com/ghpvc/?username=ArnabKarmakarDev&style=for-the-badge&color=blueviolet)
+![Followers](https://img.shields.io/github/followers/ArnabKarmakarDev?style=for-the-badge&color=00D9FF)
 
-The application uses Firebase for authentication and
-cloud-based attendance management.
-
-## 🚀 Key Features
-
-- Teacher and student login
-- Student registration
-- Digital attendance management
-- Class and section management
-- Department management
-- Student attendance viewing
-- Firebase authentication
-- Cloud Firestore database
-- Role-based access
-
-## 🛠️ Technologies Used
-
-| Technology | Purpose |
-|---|---|
-| Java | Application development |
-| XML | User interface design |
-| Android Studio | Development environment |
-| Firebase Authentication | User login |
-| Cloud Firestore | Database |
-| Gradle | Build management |
-| Git & GitHub | Version control |
-
-## 📱 Application Screenshots
-
-<p align="center">
-<img src="screenshots/login.png" width="220"/>
-<img src="screenshots/teacher-dashboard.png" width="220"/>
-<img src="screenshots/student-dashboard.png" width="220"/>
-</p>
-
-<p align="center">
-<img src="screenshots/attendance.png" width="220"/>
-<img src="screenshots/registration.png" width="220"/>
-</p>
-
-## 📂 Project Structure
-
-    Smart-Student-Attendance-System/
-    ├── app/
-    │   └── src/
-    │       └── main/
-    │           ├── java/
-    │           ├── res/
-    │           └── AndroidManifest.xml
-    ├── gradle/
-    ├── screenshots/
-    ├── build.gradle
-    ├── settings.gradle
-    └── README.md
-
-## ⚙️ Installation
-
-1. Clone this repository:
-
-       git clone https://github.com/ArnabKarmakarDev/Smart-Student-Attendance-System.git
-
-2. Open the project in Android Studio.
-3. Sync the Gradle files.
-4. Create your own Firebase project.
-5. Register the Android application in Firebase.
-6. Download google-services.json.
-7. Place it inside the app/ directory.
-8. Enable Firebase Authentication and Cloud Firestore.
-9. Configure secure Firestore rules and user roles.
-10. Build and run the application.
-
-## 🔐 Security
-
-- Firebase-based authentication.
-- Teacher and student access separation.
-- Students should only access their own attendance.
-- Private credentials must not be committed.
-
-Firebase configuration and security rules must be
-configured before using the application.
-
-## 🔮 Future Enhancements
-
-- AI-based face recognition
-- Multiple face attendance detection
-- QR code attendance
-- Attendance analytics
-- PDF and Excel report generation
-- Push notifications
-- Offline attendance support
-
-## 👨‍💻 Developer
-
-**Arnab Karmakar**
-
-MCA Student | AI/ML Enthusiast | Android Developer
-
-GitHub: https://github.com/ArnabKarmakarDev
+</div>
 
 ---
 
-<p align="center">
-⭐ If you find this project useful, consider giving it a star.
-</p>
+## ⚡ About Me
+
+```python
+class Developer:
+    name = "Arnab Karmakar"
+    education = "Master of Computer Applications"
+    university = "Brainware University"
+    location = "West Bengal, India"
+
+    interests = [
+        "Artificial Intelligence",
+        "Machine Learning",
+        "Android Development",
+        "Software Engineering"
+    ]
+
+    currently_building = "NEXUS AI Assistant"
+
+    motto = "Learn. Build. Innovate."
+```
+
+---
+
+## 🧠 Technology Arsenal
+
+<div align="center">
+
+### Programming Languages
+
+<img src="https://skillicons.dev/icons?i=python,java,c,js,html,css"/>
+
+### AI & Machine Learning
+
+<img src="https://skillicons.dev/icons?i=opencv,sklearn,tensorflow,pytorch"/>
+
+### Application & Web Development
+
+<img src="https://skillicons.dev/icons?i=androidstudio,firebase,react,nodejs,express"/>
+
+### Database & Developer Tools
+
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,sqlite,git,github,vscode,postman"/>
+
+</div>
+
+---
+
+## 🚀 Featured Projects
+
+| Project | Technology | Category |
+|---|---|---|
+| [ClassFrame](https://github.com/ArnabKarmakarDev/Smart-Student-Attendance-System) | Java, Firebase | Android |
+| NEXUS AI Assistant | Python, PyQt6, Ollama | Artificial Intelligence |
+| Face Recognition Attendance | Python, OpenCV | Computer Vision |
+| Spam Email Detection | Python, Scikit-learn | Machine Learning |
+| TrueLens AI | Android | AI Image Detection |
+| Doctor Appointment System | MERN Stack | Web Development |
+
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=ArnabKarmakarDev&show_icons=true&theme=tokyonight&hide_border=true"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ArnabKarmakarDev&layout=compact&theme=tokyonight&hide_border=true"/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=ArnabKarmakarDev&theme=tokyonight&hide_border=true"/>
+
+</div>
+
+---
+
+## 📈 Contribution Activity
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=ArnabKarmakarDev&bg_color=0D1117&color=00D9FF&line=8B5CF6&point=FFFFFF&hide_border=true"/>
+
+</div>
+
+---
+
+## 🎯 Currently Exploring
+
+- Large Language Models
+- Deep Learning
+- Intelligent Automation
+- Computer Vision
+- Full Stack Development
+- AI Research
+
+---
+
+## 🤝 Connect With Me
+
+<div align="center">
+
+<a href="https://github.com/ArnabKarmakarDev">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+### Learn. Build. Innovate.
+
+**Turning ideas into intelligent solutions.**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:4F46E5,100:00D9FF&height=130&section=footer"/>
+
+</div>
