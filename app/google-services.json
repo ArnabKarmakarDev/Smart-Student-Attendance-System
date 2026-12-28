@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "498388830217",
+    "project_id": "classframe-fefc7",
+    "storage_bucket": "classframe-fefc7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:498388830217:android:a475c9ce7b501addec10d8",
+        "android_client_info": {
+          "package_name": "com.arnab.studentattendance"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDo2yXvR62h1UNhGBcLAZNFAVE8YS2T2LM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
